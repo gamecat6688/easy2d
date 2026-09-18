@@ -224,7 +224,7 @@
 			</File>
 		</Filter>
 		<File
-			RelativePath="..\..\..\samples\easy2d_test\ReadMe.txt"
+			RelativePath="..\..\..\samples\easy2d_test\README.md"
 			>
 		</File>
 	</Files>
